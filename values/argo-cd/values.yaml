@@ -1,6 +1,6 @@
-global:
-  image:
-    tag: v3.6.0-rc1
+# global:
+#   image:
+#     tag: v3.6.0-rc1
 
 fullnameOverride: argocd
 
