@@ -113,7 +113,8 @@ xApplicationSets:
           repoURL: git@github.com:tombulled/tenant-lite.git
           # targetRevision: main
           targetRevision: feature/implement-tenant-lite-chart
-          path: tenant
+          # path: tenant
+          path: tenant-lite
           helm:
             valueFiles:
               - "$k8s/tenants/defaults.yaml"
