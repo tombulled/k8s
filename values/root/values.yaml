@@ -24,6 +24,7 @@ appProjects:
     sourceRepos:
       - git@github.com:tombulled/k8s.git
       - git@github.com:tombulled/tenant.git
+      - git@github.com:tombulled/tenant-lite.git # TEMP
     clusterResourceWhitelist:
       - group: ""
         kind: Namespace
