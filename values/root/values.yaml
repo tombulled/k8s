@@ -109,12 +109,12 @@ xApplicationSets:
       name: "tenant-{{ `{{.id}}` }}"
       sourcesObject:
         main:
-          repoURL: git@github.com:tombulled/tenant.git
-          targetRevision: main
-          path: tenant
-          # repoURL: git@github.com:tombulled/tenant-lite.git
-          # targetRevision: feature/implement-tenant-lite-chart
-          # path: tenant-lite
+          # repoURL: git@github.com:tombulled/tenant.git
+          # targetRevision: main
+          # path: tenant
+          repoURL: git@github.com:tombulled/tenant-lite.git
+          targetRevision: feature/implement-tenant-lite-chart
+          path: tenant-lite
           helm:
             valueFiles:
               - "$k8s/tenants/defaults.yaml"
