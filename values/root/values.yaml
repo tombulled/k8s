@@ -63,8 +63,10 @@ applications:
       namespace: argocd
     sourcesObject:
       main:
-        repoURL: git@github.com:tombulled/tenant.git
-        targetRevision: main
+        # repoURL: git@github.com:tombulled/tenant.git
+        repoURL: git@github.com:tombulled/tenant-lite.git
+        # targetRevision: main
+        targetRevision: feature/implement-tenant-lite-chart
         path: tenant
         helm:
           valueFiles:
