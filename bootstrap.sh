@@ -24,7 +24,7 @@ helm install \
 helm install \
     argo-cd \
     argo-cd \
-    --version 10.9.2 \
+    --version 10.20.4 \
     --repo https://argoproj.github.io/argo-helm \
     -n argocd \
     -f values/argo-cd/values.yaml \
